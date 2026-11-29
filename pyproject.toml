@@ -16,7 +16,7 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-  "lxml==6.2.0",
+  "lxml==6.2.1",
   "ops==3.10.0",
   "pydantic==2.14.4",
   "signxml==5.3.1",
