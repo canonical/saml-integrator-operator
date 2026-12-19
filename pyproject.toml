@@ -17,9 +17,9 @@ classifiers = [
 ]
 dependencies = [
   "lxml==6.2.1",
-  "ops==3.10.1",
+  "ops==3.11.0",
   "pydantic==2.14.4",
-  "signxml==5.4.0",
+  "signxml==5.5.0",
 ]
 
 [dependency-groups]
@@ -58,7 +58,7 @@ interface = [
 integration = [
   "allure-pytest>=2.8.18",
   "allure-pytest-collection-report @ git+https://github.com/canonical/data-platform-workflows@v24.0.0#subdirectory=python/pytest_plugins/allure_pytest_collection_report",
-  "jubilant==1.15.0",
+  "jubilant==1.16.0",
   "juju",
   "opcli ; python_version >= '3.12'",
   "pytest",
