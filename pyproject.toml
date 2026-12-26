@@ -19,7 +19,7 @@ dependencies = [
   "lxml==6.2.1",
   "ops==3.11.0",
   "pydantic==2.14.4",
-  "signxml==5.5.2",
+  "signxml==5.6.1",
 ]
 
 [dependency-groups]
