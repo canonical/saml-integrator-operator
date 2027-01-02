@@ -1793,7 +1793,7 @@ requires-dist = [
     { name = "lxml", specifier = "==6.2.1" },
     { name = "ops", specifier = "==3.11.0" },
     { name = "pydantic", specifier = "==2.14.4" },
-    { name = "signxml", specifier = "==5.6.1" },
+    { name = "signxml", specifier = "==5.6.3" },
 ]
 
 [package.metadata.requires-dev]
@@ -1837,7 +1837,7 @@ unit = [
 
 [[package]]
 name = "signxml"
-version = "5.6.1"
+version = "5.6.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -1845,9 +1845,9 @@ dependencies = [
     { name = "lxml" },
     { name = "tsp-client" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/38/79/69da9190fd3cba6c295a76993d66587d1aea80c57e4750491352c8a432fe/signxml-5.6.1.tar.gz", hash = "sha256:3d30bacdd226d48ad098d5026ddd84a9a389f8116291f4bd4a0cce1ea0a2a415", size = 1799674, upload-time = "2026-12-21T00:36:27.552Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7e/23/1c7e83cbc7a6e022c7a1ccc9240cf1e9ced0c606212ac66dc486ea187dab/signxml-5.6.3.tar.gz", hash = "sha256:bbae75c8f18e67db7ae58987a271e50c2172e8bbc393a0366af25b8e3639f014", size = 1802320, upload-time = "2027-01-01T06:18:26.505Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/7f/6e8b93dd4c4768cd8e0f6eb22c628e79aad242b0962e3bb36d3521a7b7a3/signxml-5.6.1-py3-none-any.whl", hash = "sha256:e98018b6f6d32ee16b7092ee4987c0fa512d1553e0841affd041373effb2e522", size = 85649, upload-time = "2026-12-21T00:36:25.961Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/37/383da4db968b1509f01fe0d75576fc29a4e9a1755ccd5084419a1afe4d55/signxml-5.6.3-py3-none-any.whl", hash = "sha256:38fd9af46360a67e338de0c8f25ca77a858a3e036fb0a36353bf918284c79fdd", size = 85846, upload-time = "2027-01-01T06:18:25.012Z" },
 ]
 
 [[package]]
